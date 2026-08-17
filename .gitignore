@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.tmp
+*.cache
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test / Debug files
+db.local.php
+diag_*.php
+pdo_test*.php
+env_value_pdo_test.php
+getenv_test.php
+getenv_pdo_test.php
+api_test.php
+test_api.php
+test_db.php
+test_upload.php
+check_tables.php
+diagnose.php
+install_api.php
+setup_db.php
+setup.php
+local-server.log
+local-server-error.log
+
+# Server scripts
+start-servers.bat
+start-local-server.bat
+
+# Uploads
+uploads/
+storage/
+
+# Backups
+backups/
+
+# InfinityFree deployment
+InfinityFree-Upload/

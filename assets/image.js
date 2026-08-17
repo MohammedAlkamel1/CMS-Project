@@ -1,0 +1,1 @@
+const i="/api",s=i.startsWith("http")?i.replace(/\/api$/,""):typeof window<"u"?window.location.origin:"";function a(t){return t?t.startsWith("http://")||t.startsWith("https://")||t.startsWith("data:")?t:t.startsWith("/")?s+t:t.startsWith("storage/")?s+"/"+t:t:""}export{a as r};

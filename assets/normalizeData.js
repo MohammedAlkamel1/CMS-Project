@@ -1,0 +1,1 @@
+function i(r,t=[]){return Array.isArray(r)?r:r&&typeof r=="object"&&Array.isArray(r.data)?r.data:r&&typeof r=="object"&&Array.isArray(r.items)?r.items:r&&typeof r=="object"&&Array.isArray(r.results)?r.results:t}function y(r,t={}){return r&&typeof r=="object"&&!Array.isArray(r)?r:t}export{y as a,i as n};
