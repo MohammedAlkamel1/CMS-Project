@@ -13,6 +13,28 @@
 - نظام المستخدمين والأدوار
 - دعم التحليلات
 
+
+## 📸 Screenshots - لقطات الشاشة
+
+### 🏠 Main Page & Content Display - الصفحة الرئيسية والمدونة
+![Main Page](./Assetmg/mainpage.png)
+![Blog Main Page](./Assetmg/anotherpage.png)
+
+### 📊 Admin Dashboard - لوحة التحكم الرئيسية
+![Admin Dashboard](./Assetmg/admindashboard.png)
+
+### ✍️ Article Management & Editor - إدارة وتعديل المقالات
+![Article List](./Assetmg/followblog.png)
+![Article Editor](./Assetmg/blogpage.png)
+![Single Article View](./Assetmg/insertpage.png)
+
+### 💬 Comments Moderation - إدارة التعليقات
+![Comments Page](./Assetmg/comments%20page.png)
+
+### ⚡ Performance & Settings - إعدادات الأداء والنظام
+![Performance Settings](./Assetmg/perfomancepage.png)
+
+
 ## التقنيات
 
 - **Backend:** PHP 7.4+
